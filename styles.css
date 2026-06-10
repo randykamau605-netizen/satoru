@@ -1,0 +1,72 @@
+</ > CSS * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  background-color: purple;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: row-reverse;
+  align-items: row;
+  height: 100vh;
+}
+.card {
+  justify-content: flex-start;
+  flex-direction: row;
+  background-color: purple;
+  width: 350px;
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+}
+.card .by {
+  display: flex;
+  justify-content: flex-end;
+  align-items: row;
+  align-self: center;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 100px;
+}
+.card h1 {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: row;
+  color: white;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+.card .card p {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: row;
+  color: hsl(236, 100%, 87%);
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+.stats {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  align-items: row;
+}
+.stats .stat {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: row;
+  align-items: row;
+}
+.stats .stat h2 {
+  color: white;
+  font-size: 20px;
+}
+.stats .stat p {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  color: hsl(236, 100%, 87%);
+  font-size: 12px;
+}
